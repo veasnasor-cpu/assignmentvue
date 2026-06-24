@@ -51,13 +51,15 @@
               </div>
               <!-- /.col -->
               <div class="col-4">
-                <button type="submit" class="btn btn-primary btn-block">Register</button>
+                <router-link :to="{ name: 'signin' }" class="btn btn-primary btn-block"
+                  >Register</router-link
+                >
               </div>
               <!-- /.col -->
             </div>
           </form>
 
-          <div class="social-auth-links text-center">
+          <!-- <div class="social-auth-links text-center">
             <p>- OR -</p>
             <a href="#" class="btn btn-block btn-primary">
               <i class="fab fa-facebook mr-2"></i>
@@ -67,9 +69,11 @@
               <i class="fab fa-google-plus mr-2"></i>
               Sign up using Google+
             </a>
-          </div>
+          </div> -->
 
-          <a href="login.html" class="text-center">I already have a membership (Sign In)</a>
+          <router-link :to="{ name: 'signin' }" class="text-center"
+            >I already have a membership (Sign In)</router-link
+          >
         </div>
         <!-- /.form-box -->
       </div>

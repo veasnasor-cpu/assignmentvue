@@ -9,10 +9,7 @@
         ></a>
       </li>
       <li class="nav-item d-none d-sm-inline-block">
-        <a href="index3.html" class="nav-link">Home</a>
-      </li>
-      <li class="nav-item d-none d-sm-inline-block">
-        <a href="#" class="nav-link">Contact</a>
+        <router-link :to="{ name: 'dashboard' }" class="nav-link">Dashboard</router-link>
       </li>
     </ul>
 
@@ -141,6 +138,11 @@
           <div class="dropdown-divider"></div>
           <a href="#" class="dropdown-item dropdown-footer">See All Notifications</a>
         </div>
+      </li>
+      <li class="nav-item">
+        <router-link :to="{ name: 'signin' }" class="nav-link" role="button">
+          <i class="fas fa-sign-out-alt"></i> Logout
+        </router-link>
       </li>
       <li class="nav-item">
         <a class="nav-link" data-widget="fullscreen" href="#" role="button">
