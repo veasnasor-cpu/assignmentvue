@@ -99,14 +99,24 @@
               </li>
             </ul>
           </li>
+
           <li class="nav-item">
-            <a href="#" class="nav-link">
+            <router-link :to="{ name: 'dashboard' }" class="nav-link">
               <i class="nav-icon fas fa-th"></i>
               <p>
-                Simple Link
+                Dashboard
+                <!-- <span class="right badge badge-danger">New</span> -->
+              </p>
+            </router-link>
+          </li>
+          <li class="nav-item">
+            <router-link :to="{ name: 'profile' }" class="nav-link">
+              <i class="nav-icon fas fa-th"></i>
+              <p>
+                Profile
                 <span class="right badge badge-danger">New</span>
               </p>
-            </a>
+            </router-link>
           </li>
         </ul>
       </nav>
